@@ -1,0 +1,28 @@
+# Eclipse settings
+.metadata/
+.settings/
+.classpath
+.project
+
+# Build outputs
+/target/
+bin/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# IDE specific
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated sources
+.apt_generated/
+.apt_generated_tests/
+
